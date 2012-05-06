@@ -8,7 +8,7 @@ Display message and never timeout:
 
 Display updating single line message:
 
-    for i in $(seq 1 20); do A=${A}'='; print $A; sleep 1; done | dzen2
+    for i in $(seq 1 20); do A=${A}'='; echo $A; sleep 1; done | dzen2
 
 Display header and a message with multiple lines:
 
