@@ -6,9 +6,7 @@ dzen accepts numerous options:
 * `-fn-preload`
 * `-ta` alignment of title window content: l(eft), c(center), r(ight)
 * `-tw` title window width
-* `-title-name`
 * `-sa` alignment of slave window, see "-ta"
-* `-slave-name`
 * `-l` lines, see (1)
 * `-e` events and actions, see (2)
 * `-m` menu mode, see (3)
@@ -20,5 +18,13 @@ dzen accepts numerous options:
 * `-w` width
 * `-xs` number of Xinerama screen
 * `-v` version information
+
+Undocumented options currently include:
+* `-dock`
+* `-title-name`
+* `-slave-name`
+* `-geometry`
+* `-expand`
+* `-fn-preload`
 
 See (5) for the in-text formatting language.
