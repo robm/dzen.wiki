@@ -3,7 +3,7 @@ dzen accepts numerous options:
 * `-fg`     foreground color
 * `-bg`     background color
 * `-fn`     font 
-* `-ta`     alignement of title window content: l(eft), c(center), r(ight)
+* `-ta`     alignment of title window content: l(eft), c(center), r(ight)
 * `-tw`     title window width
 * `-sa`     alignment of slave window, see "-ta"
 * `-l`      lines, see (1)
@@ -18,4 +18,4 @@ dzen accepts numerous options:
 * `-xs`     number of Xinerama screen
 * `-v`      version information
 
-See (5) for the in-text formating language.
+See (5) for the in-text formatting language.
