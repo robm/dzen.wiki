@@ -3,7 +3,6 @@ dzen accepts numerous options:
 * `-fg` foreground color
 * `-bg` background color
 * `-fn` font
-* `-fn-preload`
 * `-ta` alignment of title window content: l(eft), c(center), r(ight)
 * `-tw` title window width
 * `-sa` alignment of slave window, see "-ta"
