@@ -1,7 +1,7 @@
 Dzen is a general purpose messaging, notification and menuing program for X11. It was designed to be fast, tiny and scriptable in any language.
 
 ## Features
-* Small, fast, very tiny set of dependencies (Xlib only by default)
+* Small, fast, very tiny set of dependencies (see [[Installation requirements|Installation#Requirements]])
 * Scriptable in any language
 * Sophisticated formating language - including colours, icons, graphics
 * Versatile - display all sorts of information
