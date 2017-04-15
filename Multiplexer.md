@@ -42,32 +42,31 @@
       mkfifo dzpipe || { echo 'Could not make dzpipe'>&2; exit 1; }                                                                                                                                                 
     fi
     
+    KIDS=""
     
     # Removes the dzpipe file, then kills all child processes.
-    # There might be a way to improve the teardown so errors aren't given.
     shutdown () {
       echo "Shutting down."
       rm dzpipe && echo "dzpipe removed."
-      echo "Killing child processes. (Expect five 'no such process' errors)"
-      PARENT=$$
-      for c in $(ps -o pid | tail -n +2 | awk "\$1 != $PARENT" | xargs); do
+      echo "Killing child processes."
+      for c in $KIDS; do
         kill $c;
       done
       echo "Done."
       exit 0
     }
-
+    
     # Call shutdown() when the process is told to quit.
     trap shutdown INT QUIT
-
+    
     # Start the modules, piping them to dzpipe.
     echo "Modules starting."
     for mod in $layout; do
     if [ "$mod" != "spacer" ]; then
-      expect_unbuffer ./stat_$mod | sed --unbuffered "s/^/ITEM $mod /g" > dzpipe &
+      expect_unbuffer stat_$mod | sed --unbuffered "s/^/ITEM $mod /g" > dzpipe &
+      KIDS="$KIDS $!"
     fi
     done
-
 
     # Main loop
     # A simple associative array (rememberer) keeps track of the last string
